@@ -1,5 +1,17 @@
 # 🤖 DIO Agent
 
+# DIO Agent — Especialização em Cibersegurança
+
+Projeto desenvolvido para o bootcamp **Santander – Cibersegurança do Zero à Prática** (DIO).
+
+- **Especialização criada:** Skill `vulnerability-analysis` em `skills/vulnerability-analysis/SKILL.md` para análise estruturada de riscos (Contexto, Tríade CIA, Impacto, Probabilidade e Severidade).
+- **Base de conhecimento:** Adicionado `agent/knowledge/security-basics.md` com conceitos essenciais de AppSec e defesa.
+- **Roteamento:** Skill registrada na tabela do `AGENTS.md`.
+- **Como rodar:** Clonar o repositório (`git clone https://github.com`) e iniciar o harness (`hermes`) na pasta raiz.
+
+
+
+
 > Seu mentor com Inteligência Artificial para aprender mais e melhor na [DIO](https://dio.me).
 
 O **DIO Agent** é um agente de IA que acompanha você na sua jornada de estudos. Ele conhece as experiências da DIO (Bootcamps, Formações, Cursos, Desafios e muito mais) e ajuda você a estudar, praticar e planejar a sua carreira.
